@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-14T20:57:45.534Z",
+  "overrides": {
+    "DiziPal": "https://dizipal1586.com",
+    "FilmEkseni": "https://filmekseni.pro",
+    "FilmKovası": "https://filmkovasi.co",
+    "RoketDizi": "https://roketdizi.life"
+  },
+  "disabled": [
+    "4KFilmİzlesene",
+    "CizgiDuo",
+    "DiziMag",
+    "HDStreamAble",
+    "DiziPalOrg",
+    "DiziYo",
+    "Filmİzleİlk",
+    "FilmMakinesi",
+    "FullHDFilm",
+    "FullHDFilmİzlede",
+    "HDFilmCehennemi1",
+    "HdFilmCehennemi2",
+    "HDFilmİzle",
+    "NeO Teşhis",
+    "RecTV BC",
+    "Sinefy",
+    "MixPlayHD",
+    "AsyaLog",
+    "TurkAnime",
+    "UgurFilm",
+    "WFilmİzle"
+  ]
+}
