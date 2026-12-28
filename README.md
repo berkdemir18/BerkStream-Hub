@@ -1,4 +1,8 @@
-# BerkStream
+![Eklenti: BerkStream Hub, CloudStream için](assets/kapak.jpg)
+
+# BerkStream Hub
+
+[Kurulum](#kurulum) · [Nasıl toplanıyor](#tek-eklenti-nasıl-toplanıyor) · [Kaynaklar](#kaynaklar) · [Televizyona kurma](TV-KURULUM.md) · [Yasal uyarı](#yasal-uyarı)
 
 BerkStream artık **tek eklenti**. Bütün kaynaklar
 tek `.cs3` dosyasının içine gömülüdür: kurulumda tek satır eklersin, 60+ Türkçe
@@ -36,10 +40,8 @@ https://raw.githubusercontent.com/berkdemir18/BerkStream-Hub/builds/repo-full.js
 
 `scripts/vendor-sources.mjs`, upstream depolardaki her sağlayıcı modülünün Kotlin
 kaynağını çeker ve `BerkStream/src/main/kotlin/com/berkstream/vendor/` altına
-kopyalar. Her modül kendine özel bir pakete taşınır
-(her modül kendine özel bir pakete taşınır), böylece
-farklı depolardaki aynı isimli sınıflar
-birbirini ezmez. Alt eklentilerin `@CloudstreamPlugin` işareti kaldırılır — bir `.cs3`
+kopyalar. Her modül kendine özel bir pakete taşınır, böylece farklı depolardaki
+aynı isimli sınıflar birbirini ezmez. Alt eklentilerin `@CloudstreamPlugin` işareti kaldırılır — bir `.cs3`
 içinde tek giriş noktası olabilir — ve hepsi üretilen `VendoredSources.kt` listesi
 üzerinden `BerkStreamPlugin` tarafından kaydedilir.
 
